@@ -1,0 +1,9 @@
+body{
+    background-image:linear-gradient( rgb(232, 158, 158),rgb(147, 231, 147),rgb(143, 143, 190));
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 560px;
+}
+.dpara{
+    background-color: aliceblue;
+}
